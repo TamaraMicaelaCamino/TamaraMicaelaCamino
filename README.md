@@ -82,12 +82,4 @@
   </tr>
 </table>
  
-
-<a href="https://www.linkedin.com/in/tamara-camino"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>&nbsp;&nbsp;
-<a href="mailto:tamaramicaelafuji@gmail.com"><img src="https://img.shields.io/badge/Gmail-f78ca0?style=for-the-badge&logo=gmail&logoColor=1a1a2e" alt="Gmail"></a>
-
-<br><br>
-
-
-
 </div>
