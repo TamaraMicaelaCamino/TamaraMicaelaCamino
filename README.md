@@ -51,7 +51,18 @@ I'm a Systems Engineering student, halfway through my degree, focused on backend
   <img src="https://img.shields.io/badge/REST-API-orange" alt="REST API">
 </p>
 
-## Contact
-
-- **LinkedIn:** [linkedin.com/in/tamara-camino](https://www.linkedin.com/in/tamara-camino)
-- **Email:** [tamaramicaelafuji@gmail.com](mailto:tamaramicaelafuji@gmail.com)
+<h2>Contact</h2>
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://www.linkedin.com/in/tamara-camino">
+        <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"><br>LinkedIn
+      </a>
+    </td>
+    <td align="center">
+      <a href="mailto:tamaramicaelafuji@gmail.com">
+        <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Gmail"><br>Gmail
+      </a>
+    </td>
+  </tr>
+</table>
