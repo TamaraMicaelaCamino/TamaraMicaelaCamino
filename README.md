@@ -37,7 +37,19 @@ I'm a Systems Engineering student, halfway through my degree, focused on backend
   </tr>
 </table>
 
-<p><b>API and QA:</b> REST APIs · Swagger · Jira · Zephyr · Scrum</p>
+<h4>API and QA</h4>
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" width="40" alt=""><br>Swagger</td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" width="40" alt=""><br>Jira</td>
+  </tr>
+</table>
+
+<p>
+  <img src="https://img.shields.io/badge/Zephyr-Testing-blue" alt="Zephyr">
+  <img src="https://img.shields.io/badge/Scrum-Agile-green" alt="Scrum">
+  <img src="https://img.shields.io/badge/REST-API-orange" alt="REST API">
+</p>
 
 ## Contact
 
