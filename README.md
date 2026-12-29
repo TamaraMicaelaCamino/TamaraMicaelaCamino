@@ -14,56 +14,80 @@
 
 ---
 
-## `$ cat tech-stack.yaml`
-
-<table align="center">
+<h2>Tech Stack</h2>
+ 
+<h4>Languages</h4>
+<table>
   <tr>
-    <td width="50%" valign="top">
-      <code>├─ backend:</code><br><br>
-      <img src="https://skillicons.dev/icons?i=java,spring,mysql" alt="Java, Spring Boot, MySQL"><br>
-      <sub><code>Java · Spring Boot · MySQL · REST API</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <code>├─ languages_web:</code><br><br>
-      <img src="https://skillicons.dev/icons?i=c,js,html,css" alt="C, JavaScript, HTML, CSS"><br>
-      <sub><code>C · JavaScript · HTML · CSS</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <code>├─ qa_testing:</code><br><br>
-      <img src="https://skillicons.dev/icons?i=postman" alt="Postman">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" height="48" alt="Jira">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" height="48" alt="Swagger"><br>
-      <sub><code>Postman · Jira · Swagger · Zephyr · Scrum</code></sub>
-    </td>
-    <td valign="top">
-      <code>╰─ tools:</code><br><br>
-      <img src="https://skillicons.dev/icons?i=git,github,idea,eclipse" alt="Git, GitHub, IntelliJ IDEA, Eclipse"><br>
-      <sub><code>Git · GitHub · IntelliJ IDEA · Eclipse</code></sub>
-    </td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=java" width="40" alt=""><br>Java</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=c" width="40" alt=""><br>C</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=js" width="40" alt=""><br>JavaScript</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=html" width="40" alt=""><br>HTML</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=css" width="40" alt=""><br>CSS</td>
   </tr>
 </table>
-
+ 
+<h4>Frameworks, Databases and Tools</h4>
+<table>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=spring" width="40" alt=""><br>Spring Boot</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=mysql" width="40" alt=""><br>MySQL</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git" width="40" alt=""><br>Git</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=github" width="40" alt=""><br>GitHub</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=idea" width="40" alt=""><br>IntelliJ IDEA</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=eclipse" width="40" alt=""><br>Eclipse</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=postman" width="40" alt=""><br>Postman</td>
+  </tr>
+</table>
+ 
+<h4>API and QA</h4>
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" width="40" alt=""><br>Swagger</td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" width="40" alt=""><br>Jira</td>
+  </tr>
+</table>
+ 
+<p>
+  <img src="https://img.shields.io/badge/Zephyr-Testing-blue" alt="Zephyr">
+  <img src="https://img.shields.io/badge/Scrum-Agile-green" alt="Scrum">
+  <img src="https://img.shields.io/badge/REST-API-orange" alt="REST API">
+</p>
+ 
 ---
-
+ 
 <!-- PROJECTS: complete the data and delete this line and the closing line below
 ## `$ ls ./projects`
-
+ 
 | Project | Description | Tech |
 |---|---|---|
 | [Project name](https://github.com/TamaraMicaelaCamino/repo) | What it does | Java, Spring Boot |
 -->
-
-## `$ connect --socials`
-
-<div align="center">
+ 
+<h2>Contact</h2>
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://www.linkedin.com/in/tamara-camino">
+        <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"><br>LinkedIn
+      </a>
+    </td>
+    <td align="center">
+      <a href="mailto:tamaramicaelafuji@gmail.com">
+        <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Gmail"><br>Gmail
+      </a>
+    </td>
+  </tr>
+</table>
+ 
 
 <a href="https://www.linkedin.com/in/tamara-camino"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>&nbsp;&nbsp;
 <a href="mailto:tamaramicaelafuji@gmail.com"><img src="https://img.shields.io/badge/Gmail-f78ca0?style=for-the-badge&logo=gmail&logoColor=1a1a2e" alt="Gmail"></a>
 
 <br><br>
 
-<sub>Made with 💜 from Buenos Aires, Argentina</sub>
+
 
 </div>
