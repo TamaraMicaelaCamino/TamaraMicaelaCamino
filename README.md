@@ -1,101 +1,31 @@
-<h1 align="center"><b>Hi, I'm Tamara Camino </b>
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-</h1>
-<br>
-<!-- GIF A LA DERECHA -->
-<img src="https://64.media.tumblr.com/34499cefa1913fcf05455b98d3610b79/2b169c13e35acff4-82/s75x75_c1/33a33810852775192d750971c02cf580fe4c9e12.webp" width="45px">&nbsp;***About me***
-<p>
-  I'm a Systems Engineering student, halfway through my degree. 
-  I'm expanding my knowledge in front-end and back-end development 
-  and am looking for work experience for my first job. I'm passionate 
-  about learning and creating something new, productive, innovative, 
-  and creative.
-</p>
-<ul>
-  <li>🌱 I'm currently learning Java & Spring Boot</li>
-  <li>👯 I'm excited to collaborate on open source projects</li>
-  <li>✔ Ask me anything, I'd be happy to help</li>
-</ul>
-<p>
-  Outside of technology, 💜 I love listening to music 🎵 and reading manga 📖
-</p>
-<p>
-  👾 Additionally, I create websites about my interests and learn new technologies along the way.
-</p>
-<!-- LIMPIA EL FLOAT DEL GIF -->
-<br clear="right">
+<h1 align="center">Tamara Camino</h1>
+<p align="center"><b>Junior Java Backend Developer | Junior Manual QA Tester</b></p>
 
-<!-- TECHNOLOGIES -->
-<h3 align="center">My Skills Include</h3>
-<h4 align="center">Languages</h4>
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=java" width="40"><br>Java
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=c" width="40"><br>C
-    </td>
-  </tr>
-</table>
+## About Me
 
-<h4 align="center">Other Tools and Technologies</h4>
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=git" width="40"><br>Git
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=github" width="40"><br>GitHub
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=mysql" width="40"><br>MySQL
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=eclipse" width="40"><br>Eclipse
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=idea" width="40"><br>IntelliJ IDEA
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=spring" width="40"><br>Spring Boot
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=html" width="40"><br>HTML
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=css" width="40"><br>CSS
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=js" width="40"><br>JavaScript
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=postman" width="40"><br>Postman
-    </td>
-  </tr>
-</table>
+I'm a Systems Engineering student, halfway through my degree, focused on backend development and software testing. I'm expanding my knowledge of front-end and back-end development and looking for my first job in tech. I enjoy learning and building useful, creative solutions.
 
-<h3 align="center">My Contacts</h3>
-<table align="center">
-  <tr>
-    <td align="center">
-      <a href="https://www.linkedin.com/in/tamara-camino" target="_blank">
-        <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"/>
-      </a>
-      <div>LinkedIn</div>
-    </td>
-    <td align="center">
-      <a href="mailto:tamaramicaelafuji@gmail.com">
-        <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Gmail"/>
-      </a>
-      <div>Gmail</div>
-    </td>
-  </tr>
-</table>
-<br>
-<p align="center">
-&nbsp;Thanks for visiting my profile!
+- 🌱 Currently learning **Java** and **Spring Boot**
+- 🤝 Interested in collaborating on open source projects
+- 🔎 Open to junior backend and QA opportunities
+
+## Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,c,js,html,css" alt="Java, C, JavaScript, HTML, CSS" />
 </p>
-<p align="center">
-  <img src="https://media.giphy.com/headers/GitHub/w8ZJLtJbmuph.gif" alt="GIF">
+
+**Frameworks, Databases and Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,mysql,git,github,idea,eclipse,postman" alt="Spring Boot, MySQL, Git, GitHub, IntelliJ IDEA, Eclipse, Postman" />
 </p>
+
+**API and QA:** REST APIs · Swagger · Jira · Zephyr · Scrum
+
+## Contact
+
+- **LinkedIn:** [linkedin.com/in/tamara-camino](https://www.linkedin.com/in/tamara-camino)
+- **Email:** [tamaramicaelafuji@gmail.com](mailto:tamaramicaelafuji@gmail.com)
