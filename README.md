@@ -9,21 +9,35 @@ I'm a Systems Engineering student, halfway through my degree, focused on backend
 - 🤝 Interested in collaborating on open source projects
 - 🔎 Open to junior backend and QA opportunities
 
-## Tech Stack
+<h2>Tech Stack</h2>
 
-**Languages**
+<h4>Languages</h4>
+<table>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=java" width="40" alt=""><br>Java</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=c" width="40" alt=""><br>C</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=js" width="40" alt=""><br>JavaScript</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=html" width="40" alt=""><br>HTML</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=css" width="40" alt=""><br>CSS</td>
+  </tr>
+</table>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,c,js,html,css" alt="Java, C, JavaScript, HTML, CSS" />
-</p>
+<h4>Frameworks, Databases and Tools</h4>
+<table>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=spring" width="40" alt=""><br>Spring Boot</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=mysql" width="40" alt=""><br>MySQL</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git" width="40" alt=""><br>Git</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=github" width="40" alt=""><br>GitHub</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=idea" width="40" alt=""><br>IntelliJ IDEA</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=eclipse" width="40" alt=""><br>Eclipse</td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=postman" width="40" alt=""><br>Postman</td>
+  </tr>
+</table>
 
-**Frameworks, Databases and Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,mysql,git,github,idea,eclipse,postman" alt="Spring Boot, MySQL, Git, GitHub, IntelliJ IDEA, Eclipse, Postman" />
-</p>
-
-**API and QA:** REST APIs · Swagger · Jira · Zephyr · Scrum
+<p><b>API and QA:</b> REST APIs · Swagger · Jira · Zephyr · Scrum</p>
 
 ## Contact
 
