@@ -3,7 +3,6 @@
 </h1>
 <br>
 <!-- GIF A LA DERECHA -->
-<img align="right" width=300px alt="Unicorn" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3k5cHV3emk1NTVndWFlazh5a2p2eGkzdGIwZG1pYnc3OWlmeHhxcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/kf9BTPsP5sYLu/giphy.gif" />
 <img src="https://64.media.tumblr.com/34499cefa1913fcf05455b98d3610b79/2b169c13e35acff4-82/s75x75_c1/33a33810852775192d750971c02cf580fe4c9e12.webp" width="45px">&nbsp;***About me***
 <p>
   I'm a Systems Engineering student, halfway through my degree. 
