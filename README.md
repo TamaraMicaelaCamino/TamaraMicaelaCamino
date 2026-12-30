@@ -12,32 +12,28 @@
  
 ---
  
-<h1 align="center">Tech Stack</h1>
- 
-<p align="center"><img src="tech-stack-v2.svg" width="840" alt="Java, C, JavaScript, HTML, CSS, Spring Boot, MySQL, Git, GitHub, IntelliJ IDEA, Eclipse, Postman, Swagger, Jira"></p>
- 
+<h3 align="center">Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,c,js,html,css" alt="Java, C, JavaScript, HTML, CSS">
+</p>
+
+<h3 align="center">Frameworks, Databases and Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=spring,mysql,git,github,idea,eclipse,postman" alt="Spring Boot, MySQL, Git, GitHub, IntelliJ IDEA, Eclipse, Postman">
+</p>
+
+<h3 align="center">API and QA</h3>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" width="48" alt="Swagger">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" width="48" alt="Jira">
+</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Zephyr-Testing-blue" alt="Zephyr">
   <img src="https://img.shields.io/badge/Scrum-Agile-green" alt="Scrum">
   <img src="https://img.shields.io/badge/REST-API-orange" alt="REST API">
 </p>
- 
----
- 
-<!-- PROJECTS: complete the data and delete this line and the closing line below
-## `$ ls ./projects`
- 
-| Project | Description | Tech |
-|---|---|---|
-| [Project name](https://github.com/TamaraMicaelaCamino/repo) | What it does | Java, Spring Boot |
--->
- 
-<h1 align="center">Contact</h1>
-<p align="center">
-  <a href="https://www.linkedin.com/in/tamara-camino"><img src="linkedin.svg" width="120" alt="LinkedIn"></a>
-  <a href="mailto:tamaramicaelafuji@gmail.com"><img src="gmail.svg" width="120" alt="Gmail"></a>
-</p>
-
 
 
 
