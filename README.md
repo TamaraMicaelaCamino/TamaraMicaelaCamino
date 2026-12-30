@@ -11,23 +11,9 @@
 <p align="center"><img src="whoami-v2.svg" width="960" alt="Tamara Camino, Junior Java Backend Developer and Manual QA Tester, Buenos Aires"></p>
  
 ---
- 
-<h3 align="center">Languages</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,c,js,html,css" alt="Java, C, JavaScript, HTML, CSS">
-</p>
+<h1 align="center">Technologies</h1>
 
-<h3 align="center">Frameworks, Databases and Tools</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=spring,mysql,git,github,idea,eclipse,postman" alt="Spring Boot, MySQL, Git, GitHub, IntelliJ IDEA, Eclipse, Postman">
-</p>
-
-<h3 align="center">API and QA</h3>
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" width="48" alt="Swagger">
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" width="48" alt="Jira">
-</p>
+<p align="center"><img src="tech-stack-v3.svg" width="840" alt="Java, C, JavaScript, HTML, CSS, Spring Boot, MySQL, Git, GitHub, IntelliJ IDEA, Eclipse, Postman, Swagger, Jira"></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Zephyr-Testing-blue" alt="Zephyr">
@@ -35,7 +21,10 @@
   <img src="https://img.shields.io/badge/REST-API-orange" alt="REST API">
 </p>
 
+---
 
-
-
-
+<h1 align="center">Contact</h1>
+<p align="center">
+  <a href="https://www.linkedin.com/in/tamara-camino"><img src="linkedin-v2.svg" width="110" alt="LinkedIn"></a>
+  <a href="mailto:tamaramicaelafuji@gmail.com"><img src="gmail-v2.svg" width="110" alt="Gmail"></a>
+</p>
