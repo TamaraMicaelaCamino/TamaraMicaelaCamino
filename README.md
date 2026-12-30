@@ -1,9 +1,6 @@
 <div align="center">
 
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="50" alt="Waving hand">
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=1000&height=60&lines=Hi%2C+I'm+Tamara+Camino;Junior+Java+Backend+Developer+and+Junior+Manual+QA+Tester;Java+%7C+Spring+Boot+%7C+REST+APIs;Always+learning%2C+always+testing" alt="Tamara Camino, Junior Java Backend Developer and Junior Manual QA Tester">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=1000&height=60&lines=Hi%2C+I'm+Tamara+Camino+%F0%9F%91%8B;Junior+Java+Backend+Developer+and+Junior+Manual+QA+Tester;Java+%7C+Spring+Boot+%7C+REST+APIs;Always+learning%2C+always+testing" alt="Tamara Camino, Junior Java Backend Developer and Junior Manual QA Tester">
 
 </div>
  
