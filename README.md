@@ -6,7 +6,7 @@
  
 ---
  
-<h1 align="center">About Me</h1>
+<h1 align="center"><img src="https://64.media.tumblr.com/17a7f107b37d8478f8b7c9bf23d2aa3a/0aabf99432125628-34/s540x810/1d95af17459000f6aa4582bc22c18375e7898b2c.webp" width="40" alt=""> About Me</h1>
  
 <p align="center"><img src="whoami-v2.svg" width="960" alt="Tamara Camino, Junior Java Backend Developer and Manual QA Tester, Buenos Aires"></p>
  
