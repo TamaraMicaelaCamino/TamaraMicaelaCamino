@@ -7,7 +7,7 @@
  
 ---
  
-<h2 align="center">About Me</h2>
+<h1 align="center">About Me</h1>
  
 <p align="center"><img src="whoami-v2.svg" width="960" alt="Tamara Camino, Junior Java Backend Developer and Manual QA Tester, Buenos Aires"></p>
  
@@ -33,7 +33,7 @@
 | [Project name](https://github.com/TamaraMicaelaCamino/repo) | What it does | Java, Spring Boot |
 -->
  
-<h2 align="center">Contact</h2>
+<h1 align="center">Contact</h1>
 <p align="center">
   <a href="https://www.linkedin.com/in/tamara-camino"><img src="linkedin.svg" width="120" alt="LinkedIn"></a>
   <a href="mailto:tamaramicaelafuji@gmail.com"><img src="gmail.svg" width="120" alt="Gmail"></a>
