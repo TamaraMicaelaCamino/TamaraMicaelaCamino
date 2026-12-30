@@ -11,7 +11,7 @@
 <p align="center"><img src="whoami-v2.svg" width="960" alt="Tamara Camino, Junior Java Backend Developer and Manual QA Tester, Buenos Aires"></p>
  
 ---
-<h1 align="center">Technologies</h1>
+<h1 align="center">Tech Stack</h1>
 
 <p align="center"><img src="tech-stack-v3.svg" width="840" alt="Java, C, JavaScript, HTML, CSS, Spring Boot, MySQL, Git, GitHub, IntelliJ IDEA, Eclipse, Postman, Swagger, Jira"></p>
 
