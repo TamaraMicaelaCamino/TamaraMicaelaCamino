@@ -1,82 +1,46 @@
 <div align="center">
-
+ 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Tamara+Camino;Junior+Java+Backend+Developer+and+Junior+Manual+QA+Tester;Java+%7C+Spring+Boot+%7C+REST+APIs;Always+learning%2C+always+testing" alt="Tamara Camino, Junior Java Backend Developer and Junior Manual QA Tester">
-
-
+ 
+ 
 </div>
-
+ 
 ---
-
-<h2>About Me</h2>
-
+ 
+<h2 align="center">About Me</h2>
+ 
 <p align="center"><img src="whoami-v2.svg" width="960" alt="Tamara Camino, Junior Java Backend Developer and Manual QA Tester, Buenos Aires"></p>
-
+ 
 ---
-
-<h2>Tech Stack</h2>
-
-<h4>Languages</h4>
-<table>
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=java" width="40" alt=""><br>Java</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=c" width="40" alt=""><br>C</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=js" width="40" alt=""><br>JavaScript</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=html" width="40" alt=""><br>HTML</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=css" width="40" alt=""><br>CSS</td>
-  </tr>
-</table>
-
-<h4>Frameworks, Databases and Tools</h4>
-<table>
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=spring" width="40" alt=""><br>Spring Boot</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=mysql" width="40" alt=""><br>MySQL</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=git" width="40" alt=""><br>Git</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=github" width="40" alt=""><br>GitHub</td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=idea" width="40" alt=""><br>IntelliJ IDEA</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=eclipse" width="40" alt=""><br>Eclipse</td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=postman" width="40" alt=""><br>Postman</td>
-  </tr>
-</table>
-
-<h4>API and QA</h4>
-<table>
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" width="40" alt=""><br>Swagger</td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" width="40" alt=""><br>Jira</td>
-  </tr>
-</table>
-
-<p>
+ 
+<h2 align="center">Tech Stack</h2>
+ 
+<p align="center"><img src="tech-stack.svg" width="840" alt="Java, C, JavaScript, HTML, CSS, Spring Boot, MySQL, Git, GitHub, IntelliJ IDEA, Eclipse, Postman, Swagger, Jira"></p>
+ 
+<p align="center">
   <img src="https://img.shields.io/badge/Zephyr-Testing-blue" alt="Zephyr">
   <img src="https://img.shields.io/badge/Scrum-Agile-green" alt="Scrum">
   <img src="https://img.shields.io/badge/REST-API-orange" alt="REST API">
 </p>
-
+ 
 ---
-
+ 
 <!-- PROJECTS: complete the data and delete this line and the closing line below
 ## `$ ls ./projects`
-
+ 
 | Project | Description | Tech |
 |---|---|---|
 | [Project name](https://github.com/TamaraMicaelaCamino/repo) | What it does | Java, Spring Boot |
 -->
+ 
+<h2 align="center">Contact</h2>
+<p align="center">
+  <a href="https://www.linkedin.com/in/tamara-camino"><img src="linkedin.svg" width="120" alt="LinkedIn"></a>
+  <a href="mailto:tamaramicaelafuji@gmail.com"><img src="gmail.svg" width="120" alt="Gmail"></a>
+</p>
 
-<h2>Contact</h2>
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://www.linkedin.com/in/tamara-camino">
-        <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn"><br>LinkedIn
-      </a>
-    </td>
-    <td align="center">
-      <a href="mailto:tamaramicaelafuji@gmail.com">
-        <img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Gmail"><br>Gmail
-      </a>
-    </td>
-  </tr>
-</table>
+
+
+
+
+
