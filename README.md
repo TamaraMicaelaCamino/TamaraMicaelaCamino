@@ -1,8 +1,6 @@
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Tamara+Camino;Junior+Java+Backend+Developer+and+Junior+Manual+QA+Tester;Java+%7C+Spring+Boot+%7C+REST+APIs;Always+learning%2C+always+testing" alt="Tamara Camino, Junior Java Backend Developer and Junior Manual QA Tester">
 
-<img src="https://komarev.com/ghpvc/?username=TamaraMicaelaCamino&style=flat&color=f78ca0&label=profile+views" alt="Profile views">
-
 </div>
 
 ---
