@@ -5,7 +5,7 @@
 
 ---
 
-## `$ whoami`
+## <h2>About Me</h2>
 
 <p align="center"><img src="whoami.svg" width="960" alt="Tamara Camino, Junior Java Backend Developer and Manual QA Tester, Buenos Aires"></p>
 
